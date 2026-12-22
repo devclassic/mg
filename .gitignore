@@ -1,0 +1,9 @@
+.mygo
+
+node_modules
+dist
+build
+
+bun.lock
+
+mygo_windows_*.syso
