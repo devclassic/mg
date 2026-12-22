@@ -10,7 +10,8 @@
     "build": "mygo build",
     "build:web": "tsc --noEmit && vite build",
     "g": "mygo generate",
-    "tc": "tsc --noEmit"
+    "tc": "tsc --noEmit",
+    "format": "prettier -w ."
   },
   "dependencies": {
     "mygo-runtime": "^1.0.0-beta.14",
@@ -20,6 +21,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.2",
     "mygo-cli": "^1.0.0-beta.14",
+    "prettier": "^3.10.3",
     "typescript": "^7.1.2",
     "vite": "^8.4.5"
   }
