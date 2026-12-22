@@ -35,6 +35,17 @@ bunx mygo doctor    # 检查缺少哪些构建/设备依赖
 bunx mygo devices   # 列出可用的模拟器/真机（移动端调试用）
 ```
 
+### Linux 依赖
+
+在 Linux 上运行/构建桌面应用需要 GTK 4 与 WebKitGTK 6.0，Debian / Ubuntu 系列先安装：
+
+```sh
+sudo apt update
+sudo apt install -y libgtk-4-1 libwebkitgtk-6.0-4
+```
+
+其他发行版的包名类似（Fedora：`gtk4`、`webkitgtk6.0`；Arch：`gtk4`、`webkitgtk-6.0`），以各发行版实际包名为准。
+
 ## 快速开始
 
 ```sh
